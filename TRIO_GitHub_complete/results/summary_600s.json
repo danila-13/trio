@@ -1,0 +1,12 @@
+{
+  "seconds": 600,
+  "cycles": 86795174,
+  "lost": 5,
+  "bad": 0,
+  "over_200us": 818,
+  "avg_ns": 5415,
+  "p999_ns": 23242,
+  "max_ns": 1328572,
+  "result": "FAIL",
+  "origin": "report.docx; historical summary, not a new run"
+}

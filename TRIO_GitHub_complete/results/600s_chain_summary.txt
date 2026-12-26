@@ -1,0 +1,8 @@
+cycles=86795174 warmup_not_counted=1000
+lost=5
+bad=0
+over_200us=818
+avg_ns=5415
+p999_ns=23242
+max_ns=1328572
+RESULT=FAIL

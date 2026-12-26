@@ -1,0 +1,6 @@
+Историческая конфигурация по черновику, не дамп системы:
+Ubuntu / VirtualBox / Windows
+8 vCPU
+CPU 2,4,6
+SCHED_FIFO
+600 s

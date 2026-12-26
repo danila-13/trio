@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(TRIO LANGUAGES CXX)
+add_executable(trio trio.cpp)
+target_compile_features(trio PRIVATE cxx_std_17)
+target_compile_options(trio PRIVATE -O3)

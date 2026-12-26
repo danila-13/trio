@@ -1,0 +1,10 @@
+metric,value
+seconds,60
+cycles,8677286
+lost,4
+bad,0
+over_200us,164
+avg_ns,5418
+p999_ns,28435
+max_ns,1606825
+result,FAIL
