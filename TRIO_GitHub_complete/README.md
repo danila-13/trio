@@ -1,5 +1,8 @@
 # TRIO — обмен трёх узлов
 
+**Группа:** М3О-314БВ-24  
+**Исполнители:** Куден Д.В., Кромов М.А., Туленинова А.Е.
+
 Windows / Oracle VirtualBox; Ubuntu, 8 vCPU; три network namespace, bridge и veth. CPU 2, 4, 6; isolcpus, nohz_full, rcu_nocbs; SCHED_FIFO 80. Физическая сеть не испытывалась.
 
 ## Протокол
